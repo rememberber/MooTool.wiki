@@ -9,6 +9,13 @@
 </details>
 
 <details>
+<summary>MacOS</summary>
+
+[v1.1.0.zip](http://download.zhoubochina.com/moo/mac/MooTool-v1.1.0.zip)  
+
+</details>
+
+<details>
 <summary>Linux</summary>
 
 [v1.1.0.zip](http://download.zhoubochina.com/moo/linux/MooTool-1.1.0.zip)  
