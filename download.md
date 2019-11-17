@@ -3,7 +3,7 @@
 <details>
 <summary>Windows</summary>
 
-[MooTool-v1.2.0-x64-Setup.exe](http://download.zhoubochina.com/moo/exe/MooTool-v1.2.0-x64-Setup.exe.zip)  
+[MooTool-v1.2.0-x64-Setup.exe](http://download.zhoubochina.com/moo/exe/MooTool-v1.2.0-x64-Setup.exe)  
 [MooTool-v1.1.0-x64-Setup.exe](http://download.zhoubochina.com/moo/exe/MooTool-v1.1.0-x64-Setup.exe)  
 [MooTool-v1.0.0-x64-Setup.exe](http://download.zhoubochina.com/moo/exe/MooTool-v1.0.0-x64-Setup.exe)  
 
@@ -12,6 +12,7 @@
 <details>
 <summary>MacOS</summary>
 
+[MooToolWithJre-v1.2.0.zip](http://download.zhoubochina.com/moo/mac/MooToolWithJre-v1.2.0.zip)  
 [v1.2.0.zip](http://download.zhoubochina.com/moo/mac/MooTool-v1.2.0.zip)  
 [v1.1.0.zip](http://download.zhoubochina.com/moo/mac/MooTool-v1.1.0.zip)  
 
